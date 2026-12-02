@@ -6,9 +6,9 @@
     "name": "World PE Ratio",
     "url": "https://worldperatio.com/index/sp-500/"
   },
-  "fetched_at": "2026-12-01T10:07:14Z",
-  "latest_data_date": "2026-11-01",
-  "record_count": 1871,
+  "fetched_at": "2026-12-02T16:58:01Z",
+  "latest_data_date": "2026-12-01",
+  "record_count": 1872,
   "records": [
     {
       "date": "1871-01-01",
@@ -7493,6 +7493,10 @@
     {
       "date": "2026-11-01",
       "pe": 23.9625
+    },
+    {
+      "date": "2026-12-01",
+      "pe": 24.1839
     }
   ]
 }

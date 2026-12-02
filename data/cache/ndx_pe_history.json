@@ -6,9 +6,9 @@
     "name": "World PE Ratio",
     "url": "https://worldperatio.com/index/nasdaq-100/"
   },
-  "fetched_at": "2026-12-01T10:07:14Z",
-  "latest_data_date": "2026-11-01",
-  "record_count": 439,
+  "fetched_at": "2026-12-02T16:58:01Z",
+  "latest_data_date": "2026-12-01",
+  "record_count": 440,
   "records": [
     {
       "date": "1990-05-01",
@@ -1765,6 +1765,10 @@
     {
       "date": "2026-11-01",
       "pe": 28.5289
+    },
+    {
+      "date": "2026-12-01",
+      "pe": 28.8804
     }
   ]
 }
