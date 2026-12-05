@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T10:46:15Z",
+  "generated_at": "2026-12-05T02:59:59Z",
   "indices": {
     "ndx": {
       "symbol": "NDX",
       "name": "Nasdaq-100",
       "pe": {
         "data_date": "2026-12-01",
-        "current": 29.1344,
-        "ten_year_percentile": 55.8,
+        "current": 24.74,
+        "ten_year_percentile": 35.0,
         "sample_count": 120,
         "sampling_frequency": "monthly",
         "percentile_method": "inclusive_empirical_cdf"
@@ -17,9 +17,9 @@
         "name": "World PE Ratio",
         "url": "https://worldperatio.com/index/nasdaq-100/"
       },
-      "fetched_at": "2026-12-03T21:07:19Z",
-      "status": "cache-fresh",
-      "is_cached": true,
+      "fetched_at": "2026-12-05T02:59:59Z",
+      "status": "source-refreshed",
+      "is_cached": false,
       "is_stale": false,
       "warning": null,
       "market": {
@@ -27,12 +27,12 @@
         "current_price": 27610.99,
         "ma200": 28151.3399,
         "ma200_sample_count": 200,
-        "vix": 18.46,
-        "vix_data_date": "2026-12-03",
+        "vix": 21.67,
+        "vix_data_date": "2026-12-04",
         "sources": [
           {
             "name": "Nasdaq",
-            "url": "https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index&fromdate=2025-09-10&todate=2026-12-04&limit=400"
+            "url": "https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index&fromdate=2025-09-11&todate=2026-12-05&limit=400"
           },
           {
             "name": "Cboe Global Markets",
@@ -43,20 +43,20 @@
             "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VXN_History.csv"
           }
         ],
-        "fetched_at": "2026-12-04T10:46:15Z",
+        "fetched_at": "2026-12-05T02:59:59Z",
         "component_fetched_at": {
-          "ndx_price": "2026-12-04T10:46:15Z",
-          "vix": "2026-12-04T10:46:15Z",
-          "vxn": "2026-12-04T10:46:15Z"
+          "ndx_price": "2026-12-05T02:59:59Z",
+          "vix": "2026-12-05T02:59:59Z",
+          "vxn": "2026-12-05T02:59:59Z"
         },
-        "verified_for_date": "2026-12-04",
+        "verified_for_date": "2026-12-05",
         "status": "source-refreshed",
         "is_cached": false,
         "has_cached_components": false,
         "is_stale": false,
         "warning": null,
-        "vxn": 26.46,
-        "vxn_data_date": "2026-12-03"
+        "vxn": 30.33,
+        "vxn_data_date": "2026-12-04"
       }
     },
     "spx": {
@@ -64,8 +64,8 @@
       "name": "S&P 500",
       "pe": {
         "data_date": "2026-12-01",
-        "current": 24.1705,
-        "ten_year_percentile": 74.2,
+        "current": 22.23,
+        "ten_year_percentile": 67.5,
         "sample_count": 120,
         "sampling_frequency": "monthly",
         "percentile_method": "inclusive_empirical_cdf"
@@ -74,18 +74,18 @@
         "name": "World PE Ratio",
         "url": "https://worldperatio.com/index/sp-500/"
       },
-      "fetched_at": "2026-12-03T21:07:19Z",
-      "status": "cache-fresh",
-      "is_cached": true,
+      "fetched_at": "2026-12-05T02:59:59Z",
+      "status": "source-refreshed",
+      "is_cached": false,
       "is_stale": false,
       "warning": null,
       "market": {
-        "data_date": "2026-12-03",
-        "current_price": 7405.98,
-        "ma200": 7365.0845,
+        "data_date": "2026-12-04",
+        "current_price": 7297.07,
+        "ma200": 7367.2604,
         "ma200_sample_count": 200,
-        "vix": 18.46,
-        "vix_data_date": "2026-12-03",
+        "vix": 21.67,
+        "vix_data_date": "2026-12-04",
         "sources": [
           {
             "name": "Cboe Global Markets",
@@ -96,12 +96,12 @@
             "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
           }
         ],
-        "fetched_at": "2026-12-04T10:46:15Z",
+        "fetched_at": "2026-12-05T02:59:59Z",
         "component_fetched_at": {
-          "spx_price": "2026-12-04T10:46:15Z",
-          "vix": "2026-12-04T10:46:15Z"
+          "spx_price": "2026-12-05T02:59:59Z",
+          "vix": "2026-12-05T02:59:59Z"
         },
-        "verified_for_date": "2026-12-04",
+        "verified_for_date": "2026-12-05",
         "status": "source-refreshed",
         "is_cached": false,
         "has_cached_components": false,

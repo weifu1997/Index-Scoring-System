@@ -7,14 +7,10 @@
     "name": "Cboe Global Markets",
     "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/SPX_History.csv"
   },
-  "fetched_at": "2026-12-04T10:46:15Z",
-  "latest_data_date": "2026-12-03",
+  "fetched_at": "2026-12-05T02:59:59Z",
+  "latest_data_date": "2026-12-04",
   "record_count": 260,
   "records": [
-    {
-      "date": "2025-11-20",
-      "close": 6538.76
-    },
     {
       "date": "2025-11-21",
       "close": 6602.99
@@ -1050,6 +1046,10 @@
     {
       "date": "2026-12-03",
       "close": 7405.98
+    },
+    {
+      "date": "2026-12-04",
+      "close": 7297.07
     }
   ]
 }
