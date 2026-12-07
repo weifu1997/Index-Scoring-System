@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T07:56:25Z",
+  "generated_at": "2026-12-07T02:48:31Z",
   "indices": {
     "ndx": {
       "symbol": "NDX",
@@ -18,8 +18,8 @@
         "url": "https://worldperatio.com/index/nasdaq-100/"
       },
       "fetched_at": "2026-12-06T07:56:25Z",
-      "status": "source-refreshed",
-      "is_cached": false,
+      "status": "cache-fresh",
+      "is_cached": true,
       "is_stale": false,
       "warning": null,
       "market": {
@@ -32,7 +32,7 @@
         "sources": [
           {
             "name": "Nasdaq",
-            "url": "https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index&fromdate=2025-09-12&todate=2026-12-06&limit=400"
+            "url": "https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index&fromdate=2025-09-13&todate=2026-12-07&limit=400"
           },
           {
             "name": "Cboe Global Markets",
@@ -43,13 +43,13 @@
             "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VXN_History.csv"
           }
         ],
-        "fetched_at": "2026-12-06T07:56:25Z",
+        "fetched_at": "2026-12-07T02:48:31Z",
         "component_fetched_at": {
-          "ndx_price": "2026-12-06T07:56:25Z",
-          "vix": "2026-12-06T07:56:25Z",
-          "vxn": "2026-12-06T07:56:25Z"
+          "ndx_price": "2026-12-07T02:48:31Z",
+          "vix": "2026-12-07T02:48:31Z",
+          "vxn": "2026-12-07T02:48:31Z"
         },
-        "verified_for_date": "2026-12-06",
+        "verified_for_date": "2026-12-07",
         "status": "source-refreshed",
         "is_cached": false,
         "has_cached_components": false,
@@ -75,8 +75,8 @@
         "url": "https://worldperatio.com/index/sp-500/"
       },
       "fetched_at": "2026-12-06T07:56:25Z",
-      "status": "source-refreshed",
-      "is_cached": false,
+      "status": "cache-fresh",
+      "is_cached": true,
       "is_stale": false,
       "warning": null,
       "market": {
@@ -96,12 +96,12 @@
             "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
           }
         ],
-        "fetched_at": "2026-12-06T07:56:25Z",
+        "fetched_at": "2026-12-07T02:48:31Z",
         "component_fetched_at": {
-          "spx_price": "2026-12-06T07:56:25Z",
-          "vix": "2026-12-06T07:56:25Z"
+          "spx_price": "2026-12-07T02:48:31Z",
+          "vix": "2026-12-07T02:48:31Z"
         },
-        "verified_for_date": "2026-12-06",
+        "verified_for_date": "2026-12-07",
         "status": "source-refreshed",
         "is_cached": false,
         "has_cached_components": false,
