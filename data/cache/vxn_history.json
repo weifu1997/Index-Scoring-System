@@ -7,14 +7,10 @@
     "name": "Cboe Global Markets",
     "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VXN_History.csv"
   },
-  "fetched_at": "2026-12-08T11:05:10Z",
-  "latest_data_date": "2026-12-07",
+  "fetched_at": "2026-12-09T06:01:57Z",
+  "latest_data_date": "2026-12-08",
   "record_count": 30,
   "records": [
-    {
-      "date": "2026-10-26",
-      "close": 26.4
-    },
     {
       "date": "2026-10-27",
       "close": 24.91
@@ -130,6 +126,10 @@
     {
       "date": "2026-12-07",
       "close": 32.44
+    },
+    {
+      "date": "2026-12-08",
+      "close": 30.5
     }
   ]
 }
