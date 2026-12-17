@@ -7,14 +7,10 @@
     "name": "Nasdaq",
     "url": "https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index&fromdate=2025-09-23&todate=2026-12-17&limit=400"
   },
-  "fetched_at": "2026-12-17T01:53:16Z",
-  "latest_data_date": "2026-12-15",
+  "fetched_at": "2026-12-17T06:18:56Z",
+  "latest_data_date": "2026-12-16",
   "record_count": 260,
   "records": [
-    {
-      "date": "2025-12-03",
-      "close": 25606.54
-    },
     {
       "date": "2025-12-04",
       "close": 25581.7
@@ -1050,6 +1046,10 @@
     {
       "date": "2026-12-15",
       "close": 25728.48
+    },
+    {
+      "date": "2026-12-16",
+      "close": 26252.68
     }
   ]
 }
