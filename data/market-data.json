@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:51:00Z",
+  "generated_at": "2026-12-19T05:32:23Z",
   "indices": {
     "ndx": {
       "symbol": "NDX",
@@ -27,8 +27,8 @@
         "current_price": 26252.68,
         "ma200": 28214.2752,
         "ma200_sample_count": 200,
-        "vix": 20.38,
-        "vix_data_date": "2026-12-17",
+        "vix": 17.39,
+        "vix_data_date": "2026-12-18",
         "sources": [
           {
             "name": "Nasdaq",
@@ -46,8 +46,8 @@
         "fetched_at": "2026-12-17T06:18:56Z",
         "component_fetched_at": {
           "ndx_price": "2026-12-17T06:18:56Z",
-          "vix": "2026-12-19T00:51:00Z",
-          "vxn": "2026-12-19T00:51:00Z"
+          "vix": "2026-12-19T05:32:23Z",
+          "vxn": "2026-12-19T05:32:23Z"
         },
         "verified_for_date": null,
         "status": "cache-fallback",
@@ -80,12 +80,12 @@
       "is_stale": false,
       "warning": null,
       "market": {
-        "data_date": "2026-12-17",
-        "current_price": 7196.6,
-        "ma200": 7379.3932,
+        "data_date": "2026-12-18",
+        "current_price": 7301.33,
+        "ma200": 7382.1997,
         "ma200_sample_count": 200,
-        "vix": 20.38,
-        "vix_data_date": "2026-12-17",
+        "vix": 17.39,
+        "vix_data_date": "2026-12-18",
         "sources": [
           {
             "name": "Cboe Global Markets",
@@ -96,10 +96,10 @@
             "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
           }
         ],
-        "fetched_at": "2026-12-19T00:51:00Z",
+        "fetched_at": "2026-12-19T05:32:23Z",
         "component_fetched_at": {
-          "spx_price": "2026-12-19T00:51:00Z",
-          "vix": "2026-12-19T00:51:00Z"
+          "spx_price": "2026-12-19T05:32:23Z",
+          "vix": "2026-12-19T05:32:23Z"
         },
         "verified_for_date": "2026-12-19",
         "status": "source-refreshed",
