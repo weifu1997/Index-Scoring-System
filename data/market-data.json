@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T05:42:43Z",
+  "generated_at": "2026-12-19T00:51:00Z",
   "indices": {
     "ndx": {
       "symbol": "NDX",
@@ -18,8 +18,8 @@
         "url": "https://worldperatio.com/index/nasdaq-100/"
       },
       "fetched_at": "2026-12-18T05:42:43Z",
-      "status": "source-refreshed",
-      "is_cached": false,
+      "status": "cache-fresh",
+      "is_cached": true,
       "is_stale": false,
       "warning": null,
       "market": {
@@ -46,8 +46,8 @@
         "fetched_at": "2026-12-17T06:18:56Z",
         "component_fetched_at": {
           "ndx_price": "2026-12-17T06:18:56Z",
-          "vix": "2026-12-18T05:42:43Z",
-          "vxn": "2026-12-18T05:42:43Z"
+          "vix": "2026-12-19T00:51:00Z",
+          "vxn": "2026-12-19T00:51:00Z"
         },
         "verified_for_date": null,
         "status": "cache-fallback",
@@ -55,8 +55,8 @@
         "has_cached_components": true,
         "is_stale": true,
         "warning": "refresh failed; using last valid cache: The read operation timed out",
-        "vxn": 27.11,
-        "vxn_data_date": "2026-12-17"
+        "vxn": 23.53,
+        "vxn_data_date": "2026-12-18"
       }
     },
     "spx": {
@@ -75,8 +75,8 @@
         "url": "https://worldperatio.com/index/sp-500/"
       },
       "fetched_at": "2026-12-18T05:42:43Z",
-      "status": "source-refreshed",
-      "is_cached": false,
+      "status": "cache-fresh",
+      "is_cached": true,
       "is_stale": false,
       "warning": null,
       "market": {
@@ -96,12 +96,12 @@
             "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
           }
         ],
-        "fetched_at": "2026-12-18T05:42:43Z",
+        "fetched_at": "2026-12-19T00:51:00Z",
         "component_fetched_at": {
-          "spx_price": "2026-12-18T05:42:43Z",
-          "vix": "2026-12-18T05:42:43Z"
+          "spx_price": "2026-12-19T00:51:00Z",
+          "vix": "2026-12-19T00:51:00Z"
         },
-        "verified_for_date": "2026-12-18",
+        "verified_for_date": "2026-12-19",
         "status": "source-refreshed",
         "is_cached": false,
         "has_cached_components": false,
