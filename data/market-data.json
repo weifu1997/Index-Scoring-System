@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T23:58:12Z",
+  "generated_at": "2026-12-20T05:27:14Z",
   "indices": {
     "ndx": {
       "symbol": "NDX",
@@ -18,8 +18,8 @@
         "url": "https://worldperatio.com/index/nasdaq-100/"
       },
       "fetched_at": "2026-12-19T23:58:12Z",
-      "status": "source-refreshed",
-      "is_cached": false,
+      "status": "cache-fresh",
+      "is_cached": true,
       "is_stale": false,
       "warning": null,
       "market": {
@@ -46,8 +46,8 @@
         "fetched_at": "2026-12-17T06:18:56Z",
         "component_fetched_at": {
           "ndx_price": "2026-12-17T06:18:56Z",
-          "vix": "2026-12-19T23:58:12Z",
-          "vxn": "2026-12-19T23:58:12Z"
+          "vix": "2026-12-20T05:27:14Z",
+          "vxn": "2026-12-20T05:27:14Z"
         },
         "verified_for_date": null,
         "status": "cache-fallback",
@@ -75,8 +75,8 @@
         "url": "https://worldperatio.com/index/sp-500/"
       },
       "fetched_at": "2026-12-19T23:58:12Z",
-      "status": "source-refreshed",
-      "is_cached": false,
+      "status": "cache-fresh",
+      "is_cached": true,
       "is_stale": false,
       "warning": null,
       "market": {
@@ -96,10 +96,10 @@
             "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
           }
         ],
-        "fetched_at": "2026-12-19T23:58:12Z",
+        "fetched_at": "2026-12-20T05:27:14Z",
         "component_fetched_at": {
-          "spx_price": "2026-12-19T23:58:12Z",
-          "vix": "2026-12-19T23:58:12Z"
+          "spx_price": "2026-12-20T05:27:14Z",
+          "vix": "2026-12-20T05:27:14Z"
         },
         "verified_for_date": "2026-12-20",
         "status": "source-refreshed",
