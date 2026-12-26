@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T01:32:52Z",
+  "generated_at": "2026-12-26T06:23:03Z",
   "indices": {
     "ndx": {
       "symbol": "NDX",
@@ -46,8 +46,8 @@
         "fetched_at": "2026-12-17T06:18:56Z",
         "component_fetched_at": {
           "ndx_price": "2026-12-17T06:18:56Z",
-          "vix": "2026-12-26T01:32:52Z",
-          "vxn": "2026-12-26T01:32:52Z"
+          "vix": "2026-12-26T06:23:03Z",
+          "vxn": "2026-12-26T06:23:03Z"
         },
         "verified_for_date": null,
         "status": "cache-fallback",
@@ -96,10 +96,10 @@
             "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
           }
         ],
-        "fetched_at": "2026-12-26T01:32:52Z",
+        "fetched_at": "2026-12-26T06:23:03Z",
         "component_fetched_at": {
-          "spx_price": "2026-12-26T01:32:52Z",
-          "vix": "2026-12-26T01:32:52Z"
+          "spx_price": "2026-12-26T06:23:03Z",
+          "vix": "2026-12-26T06:23:03Z"
         },
         "verified_for_date": "2026-12-26",
         "status": "source-refreshed",
