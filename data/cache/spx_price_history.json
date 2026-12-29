@@ -7,7 +7,7 @@
     "name": "Cboe Global Markets",
     "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/SPX_History.csv"
   },
-  "fetched_at": "2026-12-29T03:56:07Z",
+  "fetched_at": "2026-12-29T07:30:35Z",
   "latest_data_date": "2026-12-28",
   "record_count": 260,
   "records": [
