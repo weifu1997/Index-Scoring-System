@@ -7,14 +7,10 @@
     "name": "Cboe Global Markets",
     "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
   },
-  "fetched_at": "2026-12-31T01:52:09Z",
-  "latest_data_date": "2026-12-29",
+  "fetched_at": "2026-12-31T06:59:18Z",
+  "latest_data_date": "2026-12-30",
   "record_count": 30,
   "records": [
-    {
-      "date": "2026-11-17",
-      "close": 25.46
-    },
     {
       "date": "2026-11-18",
       "close": 24.56
@@ -130,6 +126,10 @@
     {
       "date": "2026-12-29",
       "close": 15.55
+    },
+    {
+      "date": "2026-12-30",
+      "close": 16.82
     }
   ]
 }
