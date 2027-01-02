@@ -7,7 +7,7 @@
     "name": "Cboe Global Markets",
     "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VXN_History.csv"
   },
-  "fetched_at": "2027-01-01T07:24:52Z",
+  "fetched_at": "2027-01-02T02:09:04Z",
   "latest_data_date": "2026-12-31",
   "record_count": 30,
   "records": [
